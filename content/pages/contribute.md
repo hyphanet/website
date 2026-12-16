@@ -26,7 +26,6 @@ pseudonym through Hyphanet forums such as [FMS](http://freesocial.draketo.de/fms
 
 ## [Translation](https://wiki.freenetproject.org/Translation)
 
-- via [Transifex](https://explore.transifex.com/otf/freenet/) or
 - [editing directly](https://github.com/hyphanet/wiki/wiki/Translation#translating-over-freenet)
 
 ## [Bug Tracker](https://freenet.mantishub.io/)
